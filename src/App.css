@@ -1,0 +1,110 @@
+.App {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+body {
+  background: #f8f9fa;
+}
+
+.card {
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
+}
+
+.btn {
+  border-radius: 8px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.badge {
+  padding: 0.4em 0.8em;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+.task-item {
+  border-left: 4px solid transparent;
+  transition: all 0.2s;
+  padding: 1rem;
+}
+
+.task-item:hover {
+  background-color: #f8f9fa;
+  border-left-color: #0d6efd;
+}
+
+.status-indicator {
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-align: center;
+  min-width: 120px;
+}
+
+.status-pending {
+  background-color: #fff3cd;
+  color: #856404;
+  border: 2px solid #ffc107;
+}
+
+.status-in_progress {
+  background-color: #cfe2ff;
+  color: #084298;
+  border: 2px solid #0d6efd;
+}
+
+.status-completed {
+  background-color: #d1e7dd;
+  color: #0f5132;
+  border: 2px solid #198754;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
+
+.animate__fadeIn {
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Pull to refresh indicator */
+.pull-to-refresh {
+  text-align: center;
+  padding: 1rem;
+  color: #6c757d;
+}
+
+.pull-to-refresh i {
+  font-size: 1.5rem;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
